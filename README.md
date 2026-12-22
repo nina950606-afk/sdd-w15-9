@@ -25,6 +25,12 @@
 
 | 成員編號 | 姓名 | 學號 | GitHub 帳號 |
 |---|---|---|---|
+<<<<<<< HEAD
+| 1 | | | |
+| 2 | 范阮越姜 | 411314725 | phamnguyenvietkhuong-lgtm |
+| 3 | | | |
+=======
 | 1 | 陳凱甯| 411312587| nina950606-afk |
 | 2 | 阮慶兒|411314741 | knhi280125-dot|
 | 3 | 范阮越姜|411314725 | phamnguyenvietkhuong-lgtm|
+>>>>>>> e1ff2fcd3bfe5495ae7e4882a60b10d05be82053
